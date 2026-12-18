@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>书签体检</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="popup">
+<div class="popup-wrap">
+  <div class="popup-head">
+    <img src="../../icons/icon128.png" alt="">
+    <div class="grow">
+      <div class="name">书签体检</div>
+      <div class="desc">只清真正失效的书签</div>
+    </div>
+    <span class="badge" id="phase"><span class="dot"></span>空闲</span>
+  </div>
+
+  <div class="hero">
+    <div class="n" id="dead">—</div>
+    <div class="t">条失效书签<br>可安全清理</div>
+  </div>
+
+  <div class="mini-stats">
+    <div class="m"><div class="n" id="suspect">—</div><div class="k">连不上·保留</div></div>
+    <div class="m"><div class="n" id="kept">—</div><div class="k">正常</div></div>
+    <div class="m"><div class="n" id="total">—</div><div class="k">已检查</div></div>
+  </div>
+
+  <div class="hint" id="verify"></div>
+
+  <div class="actions">
+    <button class="primary" id="clean" disabled>清理失效书签（0）</button>
+    <button id="undo" disabled>撤销上次清理</button>
+    <button class="ghost" id="open">打开控制台</button>
+  </div>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+书签栏路径	名称	网址	判定依据
+Android/Mi PC Suite	Mi PC Suite	https://pcsuite.mi.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/6Plat 46模块使用手册 - 6Plat讨论组	6Plat 46模块使用手册 - 6Plat讨论组	http://bbs2.6plat.org/d/19	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/APNI Recent Assign BLOCK	APNI Recent Assign BLOCK	http://hk1.306789.net/test	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/APNIC Recent Assign BLOCK	APNIC Recent Assign BLOCK	http://apnic.bb2.me/ipv4	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/APNIC ipv6	APNIC ipv6	http://apnic.bb2.me/ipv6	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/ARDC - New Portal	ARDC - New Portal	https://portal.ardc.net/login	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/ASN/IPv4/IPv6 租用/注册 相关主题 [长期更新] - 宕机中	ASN/IPv4/IPv6 租用/注册 相关主题 [长期更新] - 宕机中	https://timeoutagain.com/archives/24/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/BGP (1) 注册 ASN & 获取 IPV6 地址 - Netrvin | 131's Blog	BGP (1) 注册 ASN & 获取 IPV6 地址 - Netrvin | 131's Blog	https://131.re/marchives/132	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/BGP (2) 在 Vultr 和 HE 使用自己的 IPV6 地址 - Netrvin | 131's Blog	BGP (2) 在 Vultr 和 HE 使用自己的 IPV6 地址 - Netrvin | 131's Blog	https://131.re/marchives/133	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/BGP入门 [2-1] - RIPE账号注册与必要字段创建 - YekongTAT's Blog	BGP入门 [2-1] - RIPE账号注册与必要字段创建 - YekongTAT's Blog	https://www.ykhut.com/archives/72/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/BIND9 搭建 RDNS 记录服务器给你 IP 段添加 PTR 记录	BIND9 搭建 RDNS 记录服务器给你 IP 段添加 PTR 记录	https://winqi.cn/78.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/Client #1501 | LIR Services LLP	Client #1501 | LIR Services LLP	https://client.lir.services/client/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/Client Portal	Client Portal	https://client.lnk.ro/login	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/Home Page - tenbit.network	Home Page - tenbit.network	https://www.tenbit.network/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/How to create a GRE tunnel on Linux - Ask Xmodulo	How to create a GRE tunnel on Linux - Ask Xmodulo	http://ask.xmodulo.com/create-gre-tunnel-linux.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/Linux创建gre隧道 - Kvm.la - I'm alive, I'm here！ 人生的两大悲剧：想要的没得到和想要的得到了。	Linux创建gre隧道 - Kvm.la - I'm alive, I'm here！ 人生的两大悲剧：想要的没得到和想要的得到了。	https://www.kvm.la/922.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/Services | SnapServ Mathis	Services | SnapServ Mathis	https://my.snapserv.net/order/main/index/services	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/Ubuntu 18.04 rc.local systemd设置-Linux运维日志	Ubuntu 18.04 rc.local systemd设置-Linux运维日志	https://www.centos.bz/2018/05/ubuntu-18-04-rc-local-systemd%E8%AE%BE%E7%BD%AE/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/bgp vps/BGP.Exchange	BGP.Exchange	https://app.bgp.exchange/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/bgp – PSYCHOLQ Cloud	bgp – PSYCHOLQ Cloud	https://psycholq.cloud/tag/bgp/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/https://www.bgptunnel.net	https://www.bgptunnel.net	https://www.bgptunnel.net/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/start [BGP4.net]	start [BGP4.net]	https://www.bgp4.net/doku.php	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+BGP/配置阿里云ECS支持IPv6 | 六阿哥博客	配置阿里云ECS支持IPv6 | 六阿哥博客	https://blog.6ag.cn/1859.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+CDN/cdn用户控制台	cdn用户控制台	https://cdn.wdxy.net/console/index.html#/user_home	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/CloChat	CloChat	https://clochat.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/Debian9安装Go语言_教程_凤梨酥	Debian9安装Go语言_教程_凤梨酥	https://fengli.su/archives/debian9-golang.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/Duang's Blog - 在国内云盘看黄片！Alist-encrypt，一个神奇的alist插件	Duang's Blog - 在国内云盘看黄片！Alist-encrypt，一个神奇的alist插件	https://www.duangvps.com/archives/2039	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/Windows VPS 重装为 Linux 一键脚本 - SunPma'Blog	Windows VPS 重装为 Linux 一键脚本 - SunPma'Blog	https://sunpma.com/1022.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/nginx关闭默认站点/空主机头（禁止IP直接访问、防止域名恶... - Powered by Discuz!	nginx关闭默认站点/空主机头（禁止IP直接访问、防止域名恶... - Powered by Discuz!	https://bbs.vpser.net/thread-1794-1-1.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/trojan一键脚本，开启TLS1.3，系统支持centos7+/debian9+/ubuntu16+ | Randy's 堡垒	trojan一键脚本，开启TLS1.3，系统支持centos7+/debian9+/ubuntu16+ | Randy's 堡垒	https://www.atrandys.com/2019/2154.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/trojan多用户配置，简单模式+使用trojan_mysql高级模式，流量管理 | Randy's 堡垒	trojan多用户配置，简单模式+使用trojan_mysql高级模式，流量管理 | Randy's 堡垒	https://www.atrandys.com/2020/2269.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/利用BT宝塔面版反向代理/负载均衡/自建CDN加速海外网站访问-虾皮路	利用BT宝塔面版反向代理/负载均衡/自建CDN加速海外网站访问-虾皮路	https://www.shopee6.com/cross-border-jianzhan-jingyan/bt-panel-reverse-proxy-cdn.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/给OVH的vps配置ipv6地址_教程_凤梨酥	给OVH的vps配置ipv6地址_教程_凤梨酥	https://fengli.su/archives/ovh-vps-add-ipv6.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+DD/谷歌云平台不同账号间迁移实例和快照 – 迷之屋	谷歌云平台不同账号间迁移实例和快照 – 迷之屋	https://blog.shelike.me/index.php/2019/03/13/%E8%B0%B7%E6%AD%8C%E4%BA%91%E5%B9%B3%E5%8F%B0%E4%B8%8D%E5%90%8C%E8%B4%A6%E5%8F%B7%E9%97%B4%E8%BF%81%E7%A7%BB%E5%AE%9E%E4%BE%8B%E5%92%8C%E5%BF%AB%E7%85%A7/?tdsourcetag=s_pcqq_aiomsg	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+NAS/自建文件储存服务器 - 青阳のblog	自建文件储存服务器 - 青阳のblog	https://www.hipyt.cn/44.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+PT种子站/M-Team - TP :: 登錄	M-Team - TP :: 登錄	https://tp.m-team.cc/login.php	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+PT种子站/Pornbay.org	Pornbay.org	https://pornbay.org/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+SEO网站推广/360自动推送_批量多线程	360自动推送_批量多线程	https://blog.e9china.net/seo/360/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/99小号网|安全的微信小号交易平台|微信小号购买平台|微信小号出售平台 - 99小号网	99小号网|安全的微信小号交易平台|微信小号购买平台|微信小号出售平台 - 99小号网	http://99xiaohao.97maile.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/HostName查询_谷歌,百度蜘蛛真伪查询 - 谷推	HostName查询_谷歌,百度蜘蛛真伪查询 - 谷推	https://www.googlenb.com/tool/hostname.aspx	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/SEO优化排名_搜索引擎网站优化_关键词网络推广教程—冯耀宗博客	SEO优化排名_搜索引擎网站优化_关键词网络推广教程—冯耀宗博客	http://ssffx.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/不知所云生成器	不知所云生成器	http://lab.malic.xyz/bullshitGenerator/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/关键字排名查询，百度、google关键字排名查询-站长帮手网	关键字排名查询，百度、google关键字排名查询-站长帮手网	http://i.links.cn/searchkeywords.asp	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/刷关键词排名|刷百度分享|刷相关搜索|百度点击软件-互点宝	刷关键词排名|刷百度分享|刷相关搜索|百度点击软件-互点宝	http://www.hudianbao.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+SEO网站推广/地图标记/腾讯地图商户标注	腾讯地图商户标注	https://ugc.map.qq.com/AppBox/Landlord/login.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/外贸/Freelance Services Marketplace for All Businesses - Monster Backlinks	Freelance Services Marketplace for All Businesses - Monster Backlinks	https://www.monsterbacklinks.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+SEO网站推广/换链神器_友情链接|交换|购买交易平台_SEO必备工具软件	换链神器_友情链接|交换|购买交易平台_SEO必备工具软件	http://www.huanlj.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/搜索引擎搜索技巧（百度） - 羊铭天下	搜索引擎搜索技巧（百度） - 羊铭天下	https://policeman.vip/38.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/新浪微博小号自助购买平台-各大网站论坛账号购买批发与定制-DXD小号商城	新浪微博小号自助购买平台-各大网站论坛账号购买批发与定制-DXD小号商城	http://www.dxdnet.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/爱上链-网站外链友情链接购买出售买卖交易平台	爱上链-网站外链友情链接购买出售买卖交易平台	https://www.5230.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/百度刷权重教程分享（各种刷权重方法及软件）-冯耀宗博客	百度刷权重教程分享（各种刷权重方法及软件）-冯耀宗博客	https://www.ssffx.com/SEOjishu/1870.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/百度账号_知乎账号_新浪账号_所有推广账号出售购买批发平台_账号之家（自动发货） -	百度账号_知乎账号_新浪账号_所有推广账号出售购买批发平台_账号之家（自动发货） -	http://www.wwjji.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/网站流量购买,出售,提升 IP流量,来路流量,地区流量,广告点击,网站浏览量,独立访客,alexa提升-流量啦	网站流量购买,出售,提升 IP流量,来路流量,地区流量,广告点击,网站浏览量,独立访客,alexa提升-流量啦	http://www.liuliang.la/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/邮件-SendCloud	邮件-SendCloud	https://sendcloud.sohu.com/email.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+SEO网站推广/麦布自动链 - 免费收录网站的自助友情链接平台	麦布自动链 - 免费收录网站的自助友情链接平台	http://www.mybu.net/link.asp	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+edu邮箱/Expresso Livre - Conectar	Expresso Livre - Conectar	https://mail.ifsertao-pe.edu.br/login.php	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+edu邮箱/ZFAKA-自动发卡收款平台全套搭建教程 | 对接支付宝当面付收款教程 -举个栗子小白教程- 栗子博客	ZFAKA-自动发卡收款平台全套搭建教程 | 对接支付宝当面付收款教程 -举个栗子小白教程- 栗子博客	https://www.lizi.tw/web/5833.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+edu邮箱/在线商城 -	在线商城 -	https://xxx.biusc.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+edu邮箱/广东外语外贸大学 - 邮箱用户登录	广东外语外贸大学 - 邮箱用户登录	http://mail.gdufs.edu.cn/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+edu邮箱/购买商品 - 发卡猫	购买商品 - 发卡猫	https://111.faka.cat/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+edu邮箱/购买商品_爱吃泡芙	购买商品_爱吃泡芙	https://paofu.fr/product/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+edu邮箱/首页 | EDU数字商店	首页 | EDU数字商店	https://shop.eduovo.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+edu邮箱/首页 | 止步	首页 | 止步	https://vpshk.me/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+iPhone/NOHON诺希官网-香港诺希国际有限公司-苹果手机电池	NOHON诺希官网-香港诺希国际有限公司-苹果手机电池	http://www.nohon.hk/index.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+mac/Hackintosh黑苹果驱动Clover - 夏目友人帐	Hackintosh黑苹果驱动Clover - 夏目友人帐	https://xiamuyourenzhang.cn/Hackintosh-Clover-MAC/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+mac/ORANGE MAC应用商店	ORANGE MAC应用商店	https://onemac.app/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+mac/原版黑苹果安装教程 | Catalina – 苹果地带	原版黑苹果安装教程 | Catalina – 苹果地带	https://macx.top/105.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+mac/黑苹果乐园 | 专注黑苹果驱动下载|黑苹果安装教程|黑苹果系统下载|黑苹果工具下载	黑苹果乐园 | 专注黑苹果驱动下载|黑苹果安装教程|黑苹果系统下载|黑苹果工具下载	https://imac.hk/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+mail/Compose Email · Elektrine	Compose Email · Elektrine	https://z.org/email/compose	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+mail/Mailu-Admin | lao Mail	Mailu-Admin | lao Mail	https://www.lao.ac.cn/sso/login?url=/webmail/?homepage	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+win/Linux安装KMS激活服务一键脚本 - SunPma'Blog - 一个菜鸟的记录	Linux安装KMS激活服务一键脚本 - SunPma'Blog - 一个菜鸟的记录	https://sunpma.com/639.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+⚒️工具/395印章_电子印章生成器_在线印章制作大师	395印章_电子印章生成器_在线印章制作大师	http://we.h12345.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+⚒️工具/Bugmenot.com - login with these free web passwords to bypass compulsory registration	Bugmenot.com - login with these free web passwords to bypass compulsory registration	http://www.bugmenot.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+⚒️工具/发票排版助手 - 免费在线电子发票合并工具（支持PDF/PNG/JPG）	发票排版助手 - 免费在线电子发票合并工具（支持PDF/PNG/JPG）	https://fapiao.365yhb.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+⚒️工具/易支付搭建 - 别闹博客	易支付搭建 - 别闹博客	https://blog.bienao.life/2023/06/20/%E6%98%93%E6%94%AF%E4%BB%98%E6%90%AD%E5%BB%BA/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+➕驾照/大陆驾照换香港驾照流程指南 - That Interpreter	大陆驾照换香港驾照流程指南 - That Interpreter	https://thatinterpreter.net/hk-drivers-license/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+㊙️密码器/怎样将Microsoft Authenticator移至新手机 - 月灯依旧	怎样将Microsoft Authenticator移至新手机 - 月灯依旧	https://bynss.com/howto/395235.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+二手交易/iMaorStore	iMaorStore	https://buy.maor.cc/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+云储存/Fast Cloud File Migrations • Mover	Fast Cloud File Migrations • Mover	https://mover.io/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+公司注册/境外公司/英国公司每年维护 | 撸美元	英国公司每年维护 | 撸美元	https://lumeiyuan.com/%E8%8B%B1%E5%9B%BD%E5%85%AC%E5%8F%B8%E6%AF%8F%E5%B9%B4%E7%BB%B4%E6%8A%A4/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+养卡/“U付” – 说付就付，安全快速！	“U付” – 说付就付，安全快速！	https://www.soopay.net/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+前端框架/Layui - 经典开源模块化前端 UI 框架	Layui - 经典开源模块化前端 UI 框架	https://www.layui.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+前端框架/Zen Flowchart - Sign In	Zen Flowchart - Sign In	https://www.zenflowchart.com/signin	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+前端框架/lib.sinaapp.com	lib.sinaapp.com	http://lib.sinaapp.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+各类账户/八零电子书-下载PDF电子书，TXT全集电子书免费下载站	八零电子书-下载PDF电子书，TXT全集电子书免费下载站	http://www.80pdf.com/Internet.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+各类账户/淘宝贝-AWS$150$100优惠码出售-AWS抵扣券码-谷歌云GCP账号-在线购买-自动发卡网	淘宝贝-AWS$150$100优惠码出售-AWS抵扣券码-谷歌云GCP账号-在线购买-自动发卡网	https://www.taobaobei.me/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+各类账户/购买商品_城乡小卖部	购买商品_城乡小卖部	https://fk.ipansir.com/product/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+境外电商/亚马逊实用工具集 - 德胜软件	亚马逊实用工具集 - 德胜软件	https://amztools.deshengsoft.com/#/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+学习/PHP Yaf Laravel Vue Phalcon 视频教程 - PHPCasts	PHP Yaf Laravel Vue Phalcon 视频教程 - PHPCasts	https://phpcasts.org/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+学习/简明 Python 教程	简明 Python 教程	http://sebug.net/paper/python/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+小说/知轩藏书-藏尽网络中最好的精校小说	知轩藏书-藏尽网络中最好的精校小说	http://www.zxcs.me/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+开发/w3cschool菜鸟教程	w3cschool菜鸟教程	http://www.w3cschool.cc/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+开发/独立服务器安装Proxmox VE开NAT小鸡教程 | 可乐博客	独立服务器安装Proxmox VE开NAT小鸡教程 | 可乐博客	https://www.cokemine.com/proxmox1.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+撸卡/合作机构服务平台	合作机构服务平台	https://agent.77pay.com.cn/agent/index.html#/home/orgLogin	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+撸卡/金融商户服务平台	金融商户服务平台	https://mis.fortunebill.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+支付接口/Langford Pay - 稳定码支付	Langford Pay - 稳定码支付	https://pay.ucany.net/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+支付接口/合作机构服务平台	合作机构服务平台	https://agent.77pay.com.cn/agent/index.html#/userMain	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+旅行/天际通，一个APP全球上网	天际通，一个APP全球上网	http://skytone.vmall.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+旅行/首先,请验证您的资格 - Boingo Wi-Fi 万事达卡®持卡人专享	首先,请验证您的资格 - Boingo Wi-Fi 万事达卡®持卡人专享	https://redeem.boingo.com/mcsi/?lang=zh	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+浏览器/薯条IP	薯条IP	https://www.shutiaoip.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+海淘/The Hut | Fashion, Home, Beauty, Technology and Games	The Hut | Fashion, Home, Beauty, Technology and Games	http://www.thehut.com/home.dept	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+海淘/海淘网站/::: No.1 韩国代购、韩国转运平台，欢迎体验韩国海淘 :::	::: No.1 韩国代购、韩国转运平台，欢迎体验韩国海淘 :::	http://www.kmeimei.co.kr/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+海淘/海淘网站/Beauty Expert | Home of Premium Skincare and Beauty. Shop Luxury Brands Decleor, Elemis and More Now.	Beauty Expert | Home of Premium Skincare and Beauty. Shop Luxury Brands Decleor, Elemis and More Now.	http://www.beautyexpert.co.uk/home.dept	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+海淘/海淘网站/ChemistDirect - The Discount Specialists	ChemistDirect - The Discount Specialists	http://cn.chemistdirect.com.au/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+海淘/海淘网站/Online Shop 09-May-2014 08:21 PM	Online Shop 09-May-2014 08:21 PM	https://keycapsdirect.worldsecuresystems.com/OrderSecureRetrieve.aspx?ID=3635309&E=1&EID=55338785&ONAME=Online+Shop+09-May-2014+08%3a21+PM&TemplateID=570860	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+海淘/海淘返利/海淘|哪里最便宜|专业海淘deal推荐网站|海淘推荐|海淘攻略|nlzpy|nlzpy.com	海淘|哪里最便宜|专业海淘deal推荐网站|海淘推荐|海淘攻略|nlzpy|nlzpy.com	http://www.nlzpy.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+海淘/转运/Fastarz介紹 – 無卡不歡博客	Fastarz介紹 – 無卡不歡博客	https://www.wkbhjlq.tw/address/fastarz.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+海淘/转运/UKPOSTBOX英国邮政信箱商业地址可收Google AdSense PIN码-老田360	UKPOSTBOX英国邮政信箱商业地址可收Google AdSense PIN码-老田360	https://www.laotian360.com/5488.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+深圳办证/深圳住房统一编码地址	深圳住房统一编码地址	http://61.144.226.124:10000/AddressWeb/#/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+深圳办证/稠州银行结汇-义乌个体结汇账户年报需要找代办吗？-网赚测评	稠州银行结汇-义乌个体结汇账户年报需要找代办吗？-网赚测评	https://www.wangzuanceping.com/archives/572	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电子书/数字图书馆。搜索书籍。免费下载书籍	数字图书馆。搜索书籍。免费下载书籍	https://lib-eisohglawoag3wbml7dxpgnd.carbon.pm/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/"" 字幕搜索 - 字幕库(zimuku.cn)	"" 字幕搜索 - 字幕库(zimuku.cn)	https://www.zimuku.cn/search?q=	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/FIX-The Subtitle Man | FIX-The Subtitle Man	FIX-The Subtitle Man | FIX-The Subtitle Man	https://www.zimuxia.cn/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/Gimy TV 剧迷 - 高清影音免费线上看	Gimy TV 剧迷 - 高清影音免费线上看	https://cn.gimy.tv/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/Kantv.it -海外华人免费的影视网站	Kantv.it -海外华人免费的影视网站	https://kantv.it/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/Mp4电影_最新电影下载_最新高清MP4电影资源下载	Mp4电影_最新电影下载_最新高清MP4电影资源下载	https://www.domp4.cc/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/Torrent >> Magnet	Torrent >> Magnet	http://torrent2magnet.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+电影站/m3u8 player online	m3u8 player online	http://m3u8.qvdd.cn/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/全能VIP视频在线解析	全能VIP视频在线解析	https://tool.yijingying.com/video/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/咸鱼电影资源网 - SoonKan.com提供最新最快的电影、福利、写真、动漫、连续剧、抖音视频数据	咸鱼电影资源网 - SoonKan.com提供最新最快的电影、福利、写真、动漫、连续剧、抖音视频数据	http://www.soonkan.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/字幕	字幕	https://www.podnapisi.net/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/布谷TV-4K电影 – 4K蓝光原盘资源 | 索尼4K演示片 | 4K测试片 | 杜比测试碟|DTS测试碟|4K蓝光原盘免费下载	布谷TV-4K电影 – 4K蓝光原盘资源 | 索尼4K演示片 | 4K测试片 | 杜比测试碟|DTS测试碟|4K蓝光原盘免费下载	https://www.buguwu.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/我的电视（MY TV）	我的电视（MY TV）	https://lyrics.run/my-tv.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/最佳的磁力搜索引擎 - 磁力宝	最佳的磁力搜索引擎 - 磁力宝	http://cilibao.me/&p=	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/最大资源网－全球最大在线电影资源网站	最大资源网－全球最大在线电影资源网站	http://www.zuidazy2.net/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/最帅的资源信息限时分享站	最帅的资源信息限时分享站	http://got002.com/resource.html?code=slTAb4	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/磁力天堂-为您提供超清蓝光、1280高清电影、720p电影下载资讯	磁力天堂-为您提供超清蓝光、1280高清电影、720p电影下载资讯	http://www.ciligod.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/磁力天堂-超清蓝光、1280高清电影、720p电影下载	磁力天堂-超清蓝光、1280高清电影、720p电影下载	https://www.ciligod.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/磁力蜘蛛 - 磁力搜索引擎	磁力蜘蛛 - 磁力搜索引擎	http://www.eclzz.info/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/种子搜_种子帝 - DHT搜索引擎，BT种子搜索神器，磁力链接搜索引擎	种子搜_种子帝 - DHT搜索引擎，BT种子搜索神器，磁力链接搜索引擎	https://zhongziso8.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/美剧天堂 - 海量好看的美剧在线观看、最新美剧下载！	美剧天堂 - 海量好看的美剧在线观看、最新美剧下载！	https://www.meijutt.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+电影站/闪电影视-闪电影院-电影电视剧免费看	闪电影视-闪电影院-电影电视剧免费看	https://www.ak1080.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+电影站/高清MP4吧 | 电影天堂_BT天堂_最新720P、1080P高清电影磁力BT种子免注册下载。	高清MP4吧 | 电影天堂_BT天堂_最新720P、1080P高清电影磁力BT种子免注册下载。	http://www.97tvs.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+美女站/INCESTFLIX.COM - The Best Incest Porn Tube	INCESTFLIX.COM - The Best Incest Porn Tube	http://www.incestflix.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+美女站/Kizdar.Net |阿斯塔纳, 阿斯塔纳	Kizdar.Net |阿斯塔纳, 阿斯塔纳	https://eutzp-qiz1dar.com/prostitutki/astany	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+美女站/Link Preview	Link Preview	https://tmp.nulla.top/link-preview/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+美女站/Welcome | Coomer	Welcome | Coomer	https://coomer.su/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+美女站/bt下载 爱城 bt下载	bt下载 爱城 bt下载	http://208.94.244.99/bt/index.php	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+美女站/发现之门 - Powered by Discuz!	发现之门 - Powered by Discuz!	https://wnflb23.com/forum-2-1.html	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+美女站/首页 - 福利吧论坛/万能的福利吧 - Powered by Discuz!	首页 - 福利吧论坛/万能的福利吧 - Powered by Discuz!	https://wnflb23.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+视频下载/AllTube Download	AllTube Download	https://v.hi.sy/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+视频下载/BLjiex丨Vip智能视频解析	BLjiex丨Vip智能视频解析	http://vip.bljiex.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+视频下载/Uguu · Kawaii Temporary File Hosting	Uguu · Kawaii Temporary File Hosting	https://uguu.se/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+视频下载/抖音短视频无水印解析下载 - 七月辰的工具箱	抖音短视频无水印解析下载 - 七月辰的工具箱	http://tool.onlychen.cn/douyin/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+路由器/N1安装Armbian作网关指南 | Citizens	N1安装Armbian作网关指南 | Citizens	https://kolbb.com/topic/3/n1%E5%AE%89%E8%A3%85armbian%E4%BD%9C%E7%BD%91%E5%85%B3%E6%8C%87%E5%8D%97	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+路由器/Passwall使用 | x86软路由和NAS	Passwall使用 | x86软路由和NAS	https://wiki.router86.com/pages/270834/#%E8%AE%BE%E7%BD%AE%E4%B8%8A%E7%BD%91	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+验证码/Receive SMS Online | Temporary SMS and Disposable Numbers	Receive SMS Online | Temporary SMS and Disposable Numbers	https://smsreceivefree.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+验证码/海外短信验证平台	海外短信验证平台	https://www.getsms.app/#/login	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🆕虚拟卡/Amazon | 合作伙伴首页	Amazon | 合作伙伴首页	https://amztools.net//index.php?c=home&a=index	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🆕虚拟卡/VCC-PAY-不止于支付	VCC-PAY-不止于支付	https://vcc.kuakuashou.com/#/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🆕虚拟卡/Yandex.Money	Yandex.Money	https://money.yandex.ru/cards/virtual	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🆕虚拟卡/buy extra card kyc free for online shoping | онлайн карта для покупок в интернете	buy extra card kyc free for online shoping | онлайн карта для покупок в интернете	https://extracard.net/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+🆕虚拟卡/https://wallet.mmvpay.com/auth/create/	https://wallet.mmvpay.com/auth/create/	https://wallet.mmvpay.com/auth/create/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🆕虚拟卡/https://wallet.mmvpay.com/auth/login	https://wallet.mmvpay.com/auth/login	https://wallet.mmvpay.com/auth/login	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🆕虚拟卡/任务管理	任务管理	https://amztools.net//index.php?c=creditCard&a=taskLists	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🆕虚拟卡/后台登录	后台登录	https://amztools.net/index.php?c=login&a=login	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🆕虚拟卡/概览	概览	https://www.nobepay.com/app/home	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/免费主机/net2ftp - a web based FTP client	net2ftp - a web based FTP client	https://extranet.tradoc.fr/index.php	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国内云主机/TencentCloud-Renew	TencentCloud-Renew	https://tencentcloud-renew.pages.dev/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国内云主机/TencentCloud-Renew	TencentCloud-Renew	https://qqyun.pages.dev/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国内云主机/【美团开放服务】云平台,云主机,云计算,稳定靠谱	【美团开放服务】云平台,云主机,云计算,稳定靠谱	https://mos.meituan.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国内云主机/云虚拟主机 - 新浪云	云虚拟主机 - 新浪云	http://www.sinacloud.com/sch.html	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+🌐国内外主机/国内云主机/在线申请 - 国家超级计算深圳中心（深圳云计算中心）	在线申请 - 国家超级计算深圳中心（深圳云计算中心）	http://www.nsccsz.gov.cn/cloud/vm/apply.aspx	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国内云主机/苏宁云 - 中国领先的零售云服务商	苏宁云 - 中国领先的零售云服务商	http://www.suningcloud.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国内云主机/阿里云 - 弹性计算	阿里云 - 弹性计算	https://sp-buy-intl.aliyun.com/simple#/simple	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国内云主机/青果云 - 企业级云计算服务平台 拨号VPS挂机宝云主机	青果云 - 企业级云计算服务平台 拨号VPS挂机宝云主机	http://www.qgvps.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国内云主机/首页 - 中国联通云服务	首页 - 中国联通云服务	http://www.wocloud.cn/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国外云主机/Client Area - Sharon Networks, LLC	Client Area - Sharon Networks, LLC	https://whmcs.sharon.io/clientarea.php	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国外云主机/Cloud.net	Cloud.net	https://www.cloud.net/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国外云主机/HP Public Cloud	HP Public Cloud	http://www.hpcloud.com/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+🌐国内外主机/国外云主机/VirMach BF Compilation	VirMach BF Compilation	https://virmach.fat32.top/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国外云主机/Warenkorb - HT-Hosting	Warenkorb - HT-Hosting	https://ht-hosting.de/order/summer-sale-kvm-gen2	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🌐国内外主机/国外云主机/ログイン	ログイン	https://saases-enterprise.saases.jp/ec/users/login	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🎵音乐/Free MP3 Download - 320kbps MP3 and FLAC songs downloads	Free MP3 Download - 320kbps MP3 and FLAC songs downloads	https://free-mp3-download.net/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🎵音乐/Quality Sounds For Content Creators | Sampld	Quality Sounds For Content Creators | Sampld	https://sampld.app/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+📺电视直播/IPFS 电视直播	IPFS 电视直播	http://zhibo.ipfs.guide/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🔐🆚🔢网络货币/HTMoon怎么买？HTMoon最新购买教程 - HTMoon中文社区	HTMoon怎么买？HTMoon最新购买教程 - HTMoon中文社区	https://htmoon.xyz/how-to-buy-htmoon/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🔐🆚🔢网络货币/MXC抹茶 | 比特币交易平台-比特币_莱特币价格实时行情 | MXC抹茶交易所	MXC抹茶 | 比特币交易平台-比特币_莱特币价格实时行情 | MXC抹茶交易所	https://www.mxc.la/	DNS 权威服务器故障（SERVFAIL，任何解析器都无法解析）
+🔐🆚🔢网络货币/OKEx-全球领先的比特币交易平台 莱特币交易 以太坊交易 | OKEx	OKEx-全球领先的比特币交易平台 莱特币交易 以太坊交易 | OKEx	https://www.okex.com/	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🔐🆚🔢网络货币/PancakeSwap - $28.263	PancakeSwap - $28.263	https://exchange.pancakeswap.finance/#/swap	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🔐🆚🔢网络货币/轻松矿工及群控下载 [轻松矿工]	轻松矿工及群控下载 [轻松矿工]	http://www.qskg.top/download.html	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🧬域名注册网/Client Area - Itex Integrated Ventures	Client Area - Itex Integrated Ventures	https://customer.itexint.com/clientarea.php?action=domains	DNS NXDOMAIN（权威NS确认域名/子域已不存在）
+🪀浏览器/首页	首页	https://m.via-app.cn/#/tabBar/home	DNS NXDOMAIN（权威NS确认域名/子域已不存在）

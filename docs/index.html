@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>书签体检 Bookmark Auditor — 只清理真正失效的书签</title>
+<style>
+  :root{--brand:#1a73e8;--brand2:#0b4fbf;--fg:#202124;--fg2:#3c4043;--muted:#5f6368;--line:#e6e8eb;--surface:#fff;--bg:#f5f7fa;--ok:#137333;--bad:#c5221f}
+  @media (prefers-color-scheme:dark){:root{--brand:#8ab4f8;--brand2:#aecbfa;--fg:#e8eaed;--fg2:#dadce0;--muted:#9aa0a6;--line:#3c4043;--surface:#1f2023;--bg:#17181a;--ok:#81c995;--bad:#f28b82}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--brand);text-decoration:none}
+  .hero{background:linear-gradient(160deg,#eaf2ff,#f7faff 55%,var(--bg));padding:64px 24px 48px}
+  @media (prefers-color-scheme:dark){.hero{background:linear-gradient(160deg,#1b2b45,#1f2023 60%,var(--bg))}}
+  .in{max-width:960px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+  .brand img{width:64px;height:64px;border-radius:16px;box-shadow:0 8px 24px rgba(26,115,232,.28)}
+  h1{font-size:38px;line-height:1.2;margin:0 0 10px;letter-spacing:-.02em}
+  .sub{font-size:18px;color:var(--fg2);max-width:640px}
+  .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+  .btn.primary{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 2px 8px rgba(26,115,232,.3)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:44px 0}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 8px;font-size:15px}
+  .card p{margin:0;color:var(--muted);font-size:13.5px}
+  .tag{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:999px;background:rgba(26,115,232,.1);color:var(--brand);margin-bottom:10px}
+  .sec{padding:0 24px 72px}
+  .table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+  .table th,.table td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line)}
+  .table th{color:var(--muted);font-size:12.5px;font-weight:600}
+  .table tr:last-child td{border-bottom:0}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;background:rgba(26,115,232,.08);padding:1px 5px;border-radius:5px}
+  pre{background:#0f1a2b;color:#dbe7ff;padding:14px 16px;border-radius:12px;overflow:auto;font-size:13px;line-height:1.7}
+  footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:12.5px}
+  h2{font-size:22px;margin:0 0 14px;letter-spacing:-.01em}
+</style>
+</head>
+<body>
+<div class="hero"><div class="in">
+  <div class="brand">
+    <img src="https://raw.githubusercontent.com/logdns/BookmarkAuditor/main/extension/icons/icon128.png" alt="">
+    <div>
+      <div style="font-weight:700;font-size:20px">书签体检 · Bookmark Auditor</div>
+      <div style="color:var(--muted);font-size:13px">Chrome 扩展 · 开源 · MIT</div>
+    </div>
+  </div>
+  <h1>只清理真正失效的书签</h1>
+  <p class="sub">403、404、无权限、5xx、证书异常、连不上但域名还在 —— 一律保留。只有「域名/子域已经不存在」才会被清理；删完还会校验是否真的同步到了 Google 账号云端。</p>
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/logdns/BookmarkAuditor/releases/latest">下载 &amp; 安装</a>
+    <a class="btn" href="https://github.com/logdns/BookmarkAuditor">查看源码</a>
+    <a class="btn" href="privacy.html">隐私政策</a>
+  </div>
+</div></div>
+
+<div class="sec"><div class="in">
+  <div class="grid">
+    <div class="card"><span class="tag">判定口径</span><h3>保守到极致</h3><p>只有 Google 与 Cloudflare 两家 DNS 都返回 NXDOMAIN，才判定域名不存在并可清理。</p></div>
+    <div class="card"><span class="tag">安全</span><h3>可撤销</h3><p>清理前记录标题、网址与原始目录，一键按原结构恢复；最多保留 5000 条快照。</p></div>
+    <div class="card"><span class="tag">同步</span><h3>云端一致性校验</h3><p>删除后观测 15 分钟，看云端是否把已删条目推回来；配合书签指纹可跨设备比对。</p></div>
+    <div class="card"><span class="tag">隐私</span><h3>零上传</h3><p>没有服务器、没有统计、没有账号。DNS 复核只发送主机名。</p></div>
+  </div>
+
+  <h2>判定规则</h2>
+  <table class="table">
+    <tr><th>探测结果</th><th>处理</th></tr>
+    <tr><td>HTTP 2xx / 3xx</td><td>保留</td></tr>
+    <tr><td>HTTP 401 / 403 / 404 / 429 / 5xx</td><td>保留（站点存在）</td></tr>
+    <tr><td>证书过期 / 自签 / 域名不匹配</td><td>保留</td></tr>
+    <tr><td>连不上但域名可解析</td><td>保留，仅在报告中列出</td></tr>
+    <tr><td>双解析器 NXDOMAIN</td><td><b style="color:var(--bad)">可清理</b></td></tr>
+    <tr><td>双解析器 SERVFAIL（DNS 权威故障）</td><td>可选清理（默认关闭）</td></tr>
+  </table>
+
+  <h2 style="margin-top:40px">安装（开发者模式）</h2>
+  <pre>git clone https://github.com/logdns/BookmarkAuditor.git
+cd BookmarkAuditor
+npm run build          # 产出 dist/bookmark-auditor-1.0.0.zip 与 dist/unpacked/</pre>
+  <p style="color:var(--muted);font-size:14px">打开 <code>chrome://extensions</code> → 开发者模式 → 「加载已解压的扩展程序」→ 选择 <code>dist/unpacked</code>。</p>
+
+  <h2 style="margin-top:40px">开发</h2>
+  <pre>npm test     # 判定逻辑与指纹的单元测试
+npm run e2e  # Chromium + CDP 真实浏览器冒烟
+npm run build &amp;&amp; node tools/audit.mjs   # 打包并做发版审计</pre>
+</div></div>
+
+<footer>© 2026 logdns · MIT License · <a href="privacy.html">隐私政策</a></footer>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>书签体检 · 控制台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">
+  <img src="../../icons/icon128.png" alt="">
+  <div>
+    <h1>书签体检</h1>
+    <div class="tagline">Bookmark Auditor · 只清真正失效的书签</div>
+  </div>
+  <div class="spacer"></div>
+  <span class="badge" id="phase"><span class="dot"></span>空闲</span>
+</div>
+
+<div class="wrap stack">
+
+  <!-- 1. 体检 -->
+  <section class="card">
+    <div class="card-head">
+      <span class="step">1</span>
+      <h2>体检</h2>
+      <span class="sub" id="progress">尚未开始</span>
+      <div class="spacer"></div>
+      <label class="switch" title="授权后才会逐个访问书签网址">
+        <input type="checkbox" id="grant" disabled>
+        <span id="grantLabel">未授权探活</span>
+      </label>
+      <button class="ghost" id="grantBtn">授权探活</button>
+    </div>
+
+    <div class="toolbar">
+      <button class="primary" id="start">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8"/><path d="M20 4v4h-4"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 16"/><path d="M4 20v-4h4"/></svg>
+        开始体检
+      </button>
+      <button id="cancel" disabled>停止</button>
+      <div class="sep"></div>
+      <span class="hint">
+        <b>判定口径</b>：只有「域名/子域不存在（Google + Cloudflare 双解析器确认 NXDOMAIN）」才会被清理；
+        403 / 404 / 401 / 5xx / 证书异常 / 连不上但域名存在 —— 一律保留。
+      </span>
+    </div>
+
+    <div class="progress" id="progressBox" hidden>
+      <div class="meta"><span id="progressText">准备中…</span><span id="progressPct">0%</span></div>
+      <div class="bar"><i id="progressBar"></i></div>
+    </div>
+
+    <div class="stats" style="margin-top:14px">
+      <div class="stat bad"><div class="n" id="kDead">0</div><div class="k">失效（可清理）</div></div>
+      <div class="stat warn"><div class="n" id="kDns">0</div><div class="k">DNS 权威故障</div></div>
+      <div class="stat"><div class="n" id="kSus">0</div><div class="k">连不上但保留</div></div>
+      <div class="stat ok"><div class="n" id="kKeep">0</div><div class="k">正常</div></div>
+      <div class="stat info"><div class="n" id="kTotal">0</div><div class="k">总计</div></div>
+    </div>
+  </section>
+
+  <!-- 2. 结果 -->
+  <section class="card">
+    <div class="card-head">
+      <span class="step">2</span>
+      <h2>结果</h2>
+      <span class="sub" id="resultCount"></span>
+      <div class="spacer"></div>
+      <button id="exportMd">导出 Markdown</button>
+      <button id="exportCsv">导出 CSV</button>
+    </div>
+    <div class="toolbar" style="margin-bottom:12px">
+      <div class="chips" id="filters">
+        <button data-filter="all" aria-pressed="true">全部</button>
+        <button data-filter="dead" aria-pressed="false">失效</button>
+        <button data-filter="dns-broken" aria-pressed="false">DNS 故障</button>
+        <button data-filter="suspect" aria-pressed="false">保留</button>
+      </div>
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="q" placeholder="搜索标题或网址">
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th style="width:76px">判定</th><th>标题 / 网址</th><th style="width:70px">状态</th><th>说明</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <div class="empty" id="emptyState">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h6M9 16h4"/></svg>
+        <div class="t">还没有体检结果</div>
+        <div class="d">点击上方「开始体检」，或从第 3 步导入外部清单直接清理</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 清理 + 云端校验 -->
+  <section class="card">
+    <div class="card-head">
+      <span class="step">3</span>
+      <h2>清理与云端一致性校验</h2>
+      <span class="sub">删除通过 Chrome 书签 API 完成，会随账号同步上传</span>
+    </div>
+    <div class="cols">
+      <div class="stack" style="gap:12px">
+        <div class="toolbar">
+          <button class="danger" id="apply">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16"/><path d="M9 7V5h6v2"/><path d="M6 7l1 13h10l1-13"/></svg>
+            <span id="applyLabel">清理失效书签（0）</span>
+          </button>
+          <button id="undo">撤销上次清理</button>
+        </div>
+        <div class="hint" id="planHint">清理前会记录快照，可随时按原目录结构恢复。</div>
+        <div class="divider"></div>
+        <div class="field">
+          <label>导入外部清单（TSV / 纯 URL 列表，每行一个）</label>
+          <textarea id="importText" rows="4" placeholder="https://example.com/dead-page&#10;http://another.example.com/"></textarea>
+        </div>
+        <div class="toolbar"><button id="import">按清单清理</button></div>
+      </div>
+
+      <div class="stack" style="gap:12px">
+        <div class="verdict" id="verdict">
+          <div class="ring">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <div>
+            <div class="vt" id="vTitle">尚未开始校验</div>
+            <div class="vd" id="vElapsed">清理后自动观测云端是否把已删条目推回来</div>
+          </div>
+        </div>
+
+        <div class="kv">
+          <span class="k">本机书签指纹</span>
+          <span class="fp" id="vCode">—</span>
+        </div>
+        <div class="hint" id="vHint">指纹 = URL 去重排序后的 SHA-256 前 8 位，两台设备一致即证明云端已同步。</div>
+
+        <div class="toolbar">
+          <button id="vRefresh">立即校验</button>
+          <button id="vCopy">复制指纹</button>
+        </div>
+
+        <div class="divider"></div>
+        <div class="field">
+          <label>跨设备比对</label>
+          <div class="toolbar">
+            <input type="text" id="vOther" placeholder="粘贴另一台设备的指纹，如 BA-2708-4edf3d8b" style="flex:1">
+            <button id="vCompare">比对</button>
+          </div>
+        </div>
+        <div class="hint" id="vCompareHint"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 设置 -->
+  <section class="card">
+    <div class="card-head">
+      <span class="step">4</span>
+      <h2>设置</h2>
+    </div>
+    <div class="toolbar" style="gap:18px">
+      <label class="switch">
+        <input type="checkbox" id="optDnsBroken">
+        <span>同时清理「DNS 权威故障」（SERVFAIL / DNSSEC 失效）</span>
+      </label>
+      <div class="sep"></div>
+      <label class="switch">
+        <span class="k">探活超时</span>
+        <input type="number" id="optTimeout" min="3" max="30" step="1" style="width:74px"> <span class="hint">秒</span>
+      </label>
+      <label class="switch">
+        <span class="k">回流观测</span>
+        <input type="number" id="optVerify" min="3" max="60" step="1" style="width:74px"> <span class="hint">分钟</span>
+      </label>
+      <div class="spacer"></div>
+      <button class="primary" id="saveSettings">保存</button>
+    </div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="console.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eaf2ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="440" height="280" fill="url(#bg)"/>
+  <image href="icon.svg" x="34" y="70" width="140" height="140"/>
+  <text x="196" y="118" font-family="PingFang SC, Helvetica Neue, sans-serif" font-size="30" font-weight="700" fill="#1f1f1f">书签体检</text>
+  <text x="196" y="150" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#5f6368">Bookmark Auditor</text>
+  <text x="196" y="184" font-family="PingFang SC, Helvetica Neue, sans-serif" font-size="14" fill="#3c4043">只清失效域名，403/404 一律保留</text>
+  <text x="196" y="208" font-family="PingFang SC, Helvetica Neue, sans-serif" font-size="14" fill="#188038">✓ 清理后校验云端是否真的同步</text>
+</svg>
