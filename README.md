@@ -5,9 +5,9 @@
 
 [![Release](https://img.shields.io/github/v/release/logdns/BookmarkAuditor)](https://github.com/logdns/BookmarkAuditor/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Privacy](https://img.shields.io/badge/privacy-policy-brightgreen)](https://logdns.github.io/BookmarkAuditor/privacy.html)
+[![Privacy](https://img.shields.io/badge/privacy-policy-brightgreen)](https://2sb.org/BookmarkAuditor/privacy.html)
 
-**下载安装** → [Releases](https://github.com/logdns/BookmarkAuditor/releases/latest) ｜ **隐私政策** → https://logdns.github.io/BookmarkAuditor/privacy.html ｜ **项目主页** → https://logdns.github.io/BookmarkAuditor/
+**下载安装** → [Releases](https://github.com/logdns/BookmarkAuditor/releases/latest) ｜ **隐私政策** → https://2sb.org/BookmarkAuditor/privacy.html ｜ **项目主页** → https://2sb.org/BookmarkAuditor/
 
 Chrome 扩展（Manifest V3）。中文界面，无后端、无遥测、不收集任何数据。
 

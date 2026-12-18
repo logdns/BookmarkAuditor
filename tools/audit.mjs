@@ -120,7 +120,7 @@ if (fs.existsSync(zip)) {
 }
 
 /* 7. 隐私政策公开 URL */
-const privacyUrl = 'https://logdns.github.io/BookmarkAuditor/privacy.html';
+const privacyUrl = 'https://2sb.org/BookmarkAuditor/privacy.html';
 if (!fs.existsSync(path.join(root, 'docs/privacy.html'))) bad('缺少 docs/privacy.html（Pages 用）');
 ok(`隐私政策 URL: ${privacyUrl}`);
 

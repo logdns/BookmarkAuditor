@@ -3,7 +3,7 @@
   "name": "书签体检 Bookmark Auditor",
   "version": "1.0.0",
   "description": "找出已彻底失效的书签（域名/子域不存在），403、404、无权限、5xx 全部保留。支持一键清理、一键撤销，并校验删除是否真的同步到了 Google 账号云端。",
-  "homepage_url": "https://logdns.github.io/BookmarkAuditor/",
+  "homepage_url": "https://2sb.org/BookmarkAuditor/",
   "minimum_chrome_version": "110",
   "permissions": [
     "bookmarks",
